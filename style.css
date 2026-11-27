@@ -1,0 +1,32 @@
+:root{color-scheme:light;--pr:#1d4f5c;--bg:#f4f7f8;--card:#fff;--tx:#1b2b33;--mu:#607480;--bd:#d6e0e4;--ok:#2c7a3a;--bad:#c0392b}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--tx);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+h1{font-size:1.4rem;margin:0 0 4px}h2{font-size:1.05rem;margin:0 0 10px}
+.mu{color:var(--mu)}.sm{font-size:.85rem}
+input,select{color:#1b2b33;background:#fff;width:100%;min-height:42px;padding:8px 10px;border:1px solid var(--bd);border-radius:8px;background:#fff;margin-bottom:8px}
+label{display:block;font-weight:600;font-size:.85rem;margin-bottom:10px}
+.btn{min-height:40px;padding:6px 16px;border:1px solid var(--bd);border-radius:8px;background:#fff;cursor:pointer;font-weight:600}
+.btn.p{background:var(--pr);color:#fff;border-color:var(--pr)}
+.btn.s{min-height:32px;padding:2px 12px;font-size:.85rem}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:16px;margin:12px 0}
+.warn{border-left:5px solid var(--bad)}
+.err{color:var(--bad);margin:6px 0}.err-t{color:var(--bad);font-weight:600}.ok{color:var(--ok);font-weight:600}
+.login{min-height:100vh;display:grid;place-items:center;padding:16px}
+.login-card{width:100%;max-width:420px}
+.top{display:flex;gap:12px;align-items:center;flex-wrap:wrap;background:var(--pr);color:#fff;padding:12px 16px}
+.top .sm{margin-right:auto}
+.tabs{display:flex;gap:4px;background:var(--card);border-bottom:1px solid var(--bd);padding:0 12px;overflow-x:auto}
+.tab{border:0;background:none;padding:12px 14px;cursor:pointer;color:var(--mu);font-weight:600;border-bottom:3px solid transparent}
+.tab.on{color:var(--pr);border-bottom-color:var(--pr)}
+main{padding:16px;max-width:1100px;margin:0 auto}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:12px 0}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:12px;padding:14px}
+.stat b{font-size:1.6rem;display:block}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:8px}
+.table-wrap{overflow-x:auto}
+table{width:100%;border-collapse:collapse}
+th{text-align:left;font-size:.8rem;color:var(--mu);padding:8px;border-bottom:1px solid var(--bd)}
+td{padding:9px 8px;border-bottom:1px solid var(--bd);vertical-align:middle}
+.row-line{padding:6px 0;border-top:1px solid var(--bd)}
+.empty{text-align:center;padding:24px;color:var(--mu)}
+.toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--tx);color:#fff;padding:10px 18px;border-radius:8px}
